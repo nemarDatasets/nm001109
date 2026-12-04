@@ -1,0 +1,91 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Alexander Refsum Jensenius": {
+      "orcid": "0000-0001-6171-8743",
+      "affiliations": [
+        {
+          "name": "RITMO Centre for Interdisciplinary Studies in Rhythm, Time and Motion & Department of Musicology, University of Oslo"
+        }
+      ]
+    },
+    "Agata Zelechowska": {
+      "orcid": "0000-0002-0592-0717",
+      "affiliations": [
+        {
+          "name": "RITMO Centre for Interdisciplinary Studies in Rhythm, Time and Motion & Department of Musicology, University of Oslo"
+        }
+      ]
+    },
+    "Victor E. Gonzalez-Sanchez": {
+      "orcid": "0000-0002-4988-2425",
+      "affiliations": [
+        {
+          "name": "RITMO Centre for Interdisciplinary Studies in Rhythm, Time and Motion & Department of Musicology, University of Oslo"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.22035389",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3389/fpsyg.2018.01382",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001109",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001109",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Championship of Standstill 2017 (NM2017): motion capture of groups standing still to auditory stimuli",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "motion"
+  ],
+  "resource_type_specific": "Motion Dataset",
+  "sizes": [
+    "135 MB (72 files)"
+  ],
+  "formats": [
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "Optical motion capture recordings of head movement from 71 participants standing still in groups across 13 sessions of the Norwegian Championship of Standstill 2017. Sessions alternated silence with three musical stimuli, allowing study of involuntary micromotion in response to auditory input. Data are organized in BIDS Motion format with positions in meters.",
+  "methods_description": "Head movement was recorded with a Qualisys Oqus optical motion capture system at 200 Hz (3D position). Group recordings were split per participant using a marker key, converted from mm to m, and annotated with alternating silence/music segment timing.",
+  "keywords": [
+    {
+      "term": "motion capture"
+    },
+    {
+      "term": "standstill"
+    },
+    {
+      "term": "micromotion"
+    },
+    {
+      "term": "music"
+    },
+    {
+      "term": "auditory stimulation"
+    },
+    {
+      "term": "BIDS Motion"
+    }
+  ],
+  "source_hash": "07082f733992a8515e0b71d98f55b346ae271f12919bd05792770129705d5fee"
+}
