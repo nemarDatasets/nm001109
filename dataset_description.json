@@ -1,0 +1,25 @@
+{
+  "Name": "Championship of Standstill 2017 (NM2017): motion capture of groups standing still to auditory stimuli",
+  "Version": "1.0.0",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Alexander Refsum Jensenius",
+    "Agata Zelechowska",
+    "Victor E. Gonzalez-Sanchez"
+  ],
+  "EthicsApprovals": [
+    "The study obtained ethical approval from the Norwegian Center for Research Data (NSD), with the project identification number NSD2457."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.3389/fpsyg.2018.01382"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.5281/zenodo.22035389",
+      "URL": "https://zenodo.org/records/22035389"
+    }
+  ],
+  "HowToAcknowledge": "Please cite Gonzalez-Sanchez, Zelechowska & Jensenius (2018), Frontiers in Psychology (doi:10.3389/fpsyg.2018.01382) and Zenodo dataset doi:10.5281/zenodo.22035389."
+}

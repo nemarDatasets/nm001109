@@ -1,0 +1,19 @@
+{
+  "onset": {
+    "Description": "Block onset relative to motion capture start.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Block duration.",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Auditory condition (silence vs music)."
+  },
+  "stimulus_id": {
+    "Description": "Musical stimulus identifier (1=Telespringar, 2=EDM, 3=Indian classical)."
+  },
+  "stimulus_label": {
+    "Description": "Musical excerpt title."
+  }
+}

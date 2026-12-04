@@ -1,0 +1,4 @@
+name	component	type	tracked_point	units	sampling_frequency
+head_x	x	POS	head	m	200.0
+head_y	y	POS	head	m	200.0
+head_z	z	POS	head	m	200.0

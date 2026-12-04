@@ -1,0 +1,23 @@
+{
+  "participant_id": {
+    "Description": "Anonymized participant identifier mapped from group and participant_number."
+  },
+  "group": {
+    "Description": "Recording group session (A-M corresponding to A0001-A0013)."
+  },
+  "sex": {
+    "Description": "Self-reported sex (F/M)."
+  },
+  "age": {
+    "Description": "Self-reported age.",
+    "Units": "years"
+  },
+  "height_cm": {
+    "Description": "Self-reported height.",
+    "Units": "cm"
+  },
+  "head_height_mm": {
+    "Description": "Baseline reflective head marker vertical height.",
+    "Units": "mm"
+  }
+}

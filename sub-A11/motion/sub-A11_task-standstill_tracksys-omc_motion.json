@@ -1,0 +1,13 @@
+{
+  "TaskName": "standstill",
+  "TaskDescription": "6-minute group standstill task standing to alternating 30-60 s silence and musical excerpts (Telespringar, EDM, North Indian Classical Music) recorded at 200 Hz.",
+  "SamplingFrequency": 200.0,
+  "Manufacturer": "Qualisys",
+  "ManufacturersModelName": "Oqus 300/310/400",
+  "TrackingSystemName": "Qualisys OMC",
+  "POSChannelCount": 3,
+  "MotionChannelCount": 3,
+  "TrackedPointsCount": 1,
+  "RecordingDuration": 360.0,
+  "MissingValues": "n/a"
+}
