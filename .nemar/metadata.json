@@ -2,25 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Championship of Standstill 2017 (NM2017): motion capture of groups standing still to auditory stimuli",
-  "description": "Motion capture recordings of head movement from 71 participants who stood as still as possible in groups during alternating silence and musical stimuli, collected at the Norwegian Championship of Standstill 2017. The BIDS Motion dataset comprises 13 sessions (about 7.1 hours in total) of 3D head position recorded at 200 Hz. It supports research on involuntary micromotion and its correspondence to music.",
-  "methods_description": "Head position was recorded in 3D at 200 Hz with a Qualisys Oqus optical motion capture system. Groups of participants stood still across 13 sessions that alternated silence with three musical stimuli. Group exports were split into per-participant BIDS Motion recordings, with coordinates converted from mm to m.",
+  "description": "Optical motion capture recordings of head movement from 71 participants who stood as still as possible in groups during 13 sessions, alternating between silence and three musical stimuli. The dataset captures involuntary micromotion at 200 Hz with a Qualisys Oqus system and is organized in BIDS Motion format. It supports research on how music relates to human micromotion during standstill.",
+  "methods_description": "Head movement (3D position) was recorded at 200 Hz with a Qualisys Oqus optical motion capture system. Group recordings were split into individual participants and converted from mm to m. Silence and music segment timing was attached per group.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "Motion Dataset",
-  "modalities": [
-    "motion"
-  ],
-  "sizes": [
-    "135.5 MB (72 files)"
-  ],
-  "formats": [
-    ".json",
-    ".md",
-    ".tsv",
-    ".yml"
-  ],
-  "source_hash": "07082f733992a8515e0b71d98f55b346ae271f12919bd05792770129705d5fee",
   "authors": {
     "Alexander Refsum Jensenius": {
       "orcid": "0000-0001-6171-8743",
@@ -88,5 +73,20 @@
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     }
-  ]
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "Motion Dataset",
+  "modalities": [
+    "motion"
+  ],
+  "sizes": [
+    "135 MB (72 files)"
+  ],
+  "formats": [
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "7754c9f6cf76ffb0431a3e1a6fb205b7b0634c1ce28f322b7420a88e73e3213a"
 }
