@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001109-blue)](https://doi.org/10.82901/nemar.nm001109)
+
 # Championship of Standstill 2017 (NM2017): motion capture of groups standing still to auditory stimuli
 
 Source repository: https://zenodo.org/records/22035389 (DOI: 10.5281/zenodo.22035389).
